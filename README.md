@@ -1,1 +1,12 @@
-# Abdelrhman
+# Hi, I'm Abdelrhman 👋
+
+Computer Engineering student from Egypt 🇪🇬
+
+- 🌱 Currently learning: HTML, CSS, JavaScript
+- 💻 Also working with: C and embedded systems
+
+## Skills
+![Skills](https://skillicons.dev/icons?i=c,html,css,js,git,github,vscode)
+
+## Stats
+![Streak](https://streak-stats.demolab.com?user=USERNAME&theme=dark)
