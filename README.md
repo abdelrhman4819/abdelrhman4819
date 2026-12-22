@@ -10,3 +10,5 @@ Computer Engineering student from Egypt 🇪🇬
 
 ## Stats
 ![Streak](https://streak-stats.demolab.com?user=USERNAME&theme=dark)
+## Connect with me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/abdelrhman-ahmed-50425737a/)
